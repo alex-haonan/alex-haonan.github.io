@@ -20,13 +20,16 @@ redirect_from:
 
 ## Research Experience
 
-- **Intern, Alibaba’s AI Inference Platform (formerly Bailian, 百炼)** · Present
+- **Intern, Alibaba’s Bailian Inference Engine and Cache Team** · May 2026–present
   - Improving the reliability and performance of inference engines and caches
-    for large language models on the Model-as-a-Service (MaaS) platform.
+    for large language models on Alibaba’s Model-as-a-Service (MaaS) platform.
+  - Mentor [Lingjun Zhu][lingjun-zhu].
 - **Alibaba Cloud AIS Network Research** · Joined May 2025
   - Team lead [Ennan Zhai][ennan-zhai]. Mentor [Kun Qian][kun-qian].
-- **Alibaba Cloud Elastic Block Storage** · Started June 2022
-  - Research internship through the Alibaba Innovative Research (AIR) Project.
+- **Alibaba Cloud Elastic Block Storage (EBS), Kuafu Team** · Joined March 2022
+  - Team lead [Lingjun Zhu][lingjun-zhu].
+  - Started a research internship through the Alibaba Innovative Research (AIR)
+    Project in June 2022.
 
 ## Publications
 
@@ -45,3 +48,4 @@ redirect_from:
 [oasis-lab]: https://oasis-sjtu.github.io/
 [ennan-zhai]: https://ennanzhai.github.io/
 [kun-qian]: https://qiankun11516.github.io/
+[lingjun-zhu]: https://scholar.google.com/citations?user=SjUXNs8AAAAJ&hl=en
