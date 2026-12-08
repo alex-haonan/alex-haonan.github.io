@@ -19,6 +19,8 @@ My doctoral advisor is [Guangtao Xue][guangtao-xue], and my co-advisor is
 ## News
 
 - **July 2026** · [StriaTrace]({{ '/publication/2026-osdi' | relative_url }}) appeared at OSDI 2026.
+- **May 2026** · I joined Alibaba’s Bailian Inference Engine and Cache team as
+  an intern, with [Lingjun Zhu][lingjun-zhu] as my mentor.
 - **April 2026** · [Omar]({{ '/publication/2026-eurosys' | relative_url }}) appeared at EuroSys 2026.
 - **February 2026** · [ThinkAhead]({{ '/publication/2026-fast' | relative_url }}) appeared at FAST 2026.
 - **May 2025** · I joined Alibaba Cloud’s AIS Network Research group as an
@@ -34,3 +36,4 @@ My doctoral advisor is [Guangtao Xue][guangtao-xue], and my co-advisor is
 [oasis-lab]: https://oasis-sjtu.github.io/
 [ennan-zhai]: https://ennanzhai.github.io/
 [kun-qian]: https://qiankun11516.github.io/
+[lingjun-zhu]: https://scholar.google.com/citations?user=SjUXNs8AAAAJ&hl=en
