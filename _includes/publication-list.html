@@ -1,0 +1,6 @@
+{% assign publications = site.publications | sort: 'date' | reverse %}
+{% for publication in publications %}
+- **{{ publication.venue }} {{ publication.date | date: '%Y' }}** ·
+  [{{ publication.title }}]({{ publication.url | relative_url }})<br>
+  {{ publication.excerpt | strip_html | strip | replace: 'Haonan Wu', '**Haonan Wu**' }}
+{% endfor %}

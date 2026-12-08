@@ -21,16 +21,15 @@ My doctoral advisor is [Guangtao Xue][guangtao-xue], and my co-advisor is
 - **July 2026** · [StriaTrace]({{ '/publication/2026-osdi' | relative_url }}) appeared at OSDI 2026.
 - **April 2026** · [Omar]({{ '/publication/2026-eurosys' | relative_url }}) appeared at EuroSys 2026.
 - **February 2026** · [ThinkAhead]({{ '/publication/2026-fast' | relative_url }}) appeared at FAST 2026.
+- **May 2025** · I joined Alibaba Cloud’s AIS Network Research group, with [Ennan Zhai][ennan-zhai] as my team lead.
+- **May 2025** · [Kun Qian][kun-qian] became my mentor in the AIS Network Research group.
 
 ## Publications
 
-{% assign publications = site.publications | sort: 'date' | reverse %}
-{% for publication in publications %}
-- **{{ publication.venue }} {{ publication.date | date: '%Y' }}** ·
-  [{{ publication.title }}]({{ publication.url | relative_url }})<br>
-  {{ publication.excerpt | strip_html | strip | replace: 'Haonan Wu', '**Haonan Wu**' }}
-{% endfor %}
+{% include publication-list.html %}
 
 [guangtao-xue]: https://www.cs.sjtu.edu.cn/en/jiaoshiml/xueguangtao.html
 [erci-xu]: https://giorgioercixu.github.io/
 [oasis-lab]: https://oasis-sjtu.github.io/
+[ennan-zhai]: https://ennanzhai.github.io/
+[kun-qian]: https://qiankun11516.github.io/

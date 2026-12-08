@@ -7,23 +7,41 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+[Download CV (PDF)]({{ '/assets/cv.pdf' | relative_url }})
 
-You can find my CV at: [Haonan's CV]({{ '/assets/cv.pdf' | relative_url }}).
+## Education
 
-Education
-======
-* [2020-Present] Ph.D candidate of computer secience and technology, School of Electronic Information and Electrical Engineeringin (SEIEE), Shanghai Jiao Tong University (SJTU)
-* [2016-2020] B.S. of Network Engineering, School of Information and Communication Engineering, University of Electronic Science and Technology of China (UESTC)
+- **Shanghai Jiao Tong University** · Ph.D. in Computer Science
+  (September 2020–present, expected March 2027)
+  - Advisor [Guangtao Xue][guangtao-xue] and co-advisor [Erci Xu][erci-xu]
+    of the [OASIS Lab][oasis-lab].
+- **University of Electronic Science and Technology of China** · B.S. in
+  Network Engineering (2016–2020)
 
-Research Experience
-======
-* [06/2022-Present] Alibaba Innovative Research (AIR) Project
-  * Alibaba Cloud Elastic Block Storage Team
+## Research Experience
 
-Awards
-======
-* [2019] National Scholarship (1.8%)
-* [2017-2019] Scholarship for Outstanding Students, First Prize (5%)
-* [2018] China Undergraduate Mathematical Contest in Modeling(CUMCM), Sichuan Province Second Prize
-* [2019] Mathematical Contest In Modeling (MCM/ICM), Honorable Mention
+- **Intern, Alibaba’s AI Inference Platform (formerly Bailian, 百炼)** · Present
+  - Improving the reliability and performance of inference engines and caches
+    for large language models on the Model-as-a-Service (MaaS) platform.
+- **Alibaba Cloud AIS Network Research** · Joined May 2025
+  - Team lead [Ennan Zhai][ennan-zhai]. Mentor [Kun Qian][kun-qian].
+- **Alibaba Cloud Elastic Block Storage** · Started June 2022
+  - Research internship through the Alibaba Innovative Research (AIR) Project.
+
+## Publications
+
+{% include publication-list.html %}
+
+## Awards
+
+- **2019** · National Scholarship (1.8%)
+- **2019** · Mathematical Contest in Modeling (MCM/ICM), Honorable Mention
+- **2017–2019** · Scholarship for Outstanding Students, First Prize (5%)
+- **2018** · China Undergraduate Mathematical Contest in Modeling (CUMCM),
+  Sichuan Province Second Prize
+
+[guangtao-xue]: https://www.cs.sjtu.edu.cn/en/jiaoshiml/xueguangtao.html
+[erci-xu]: https://giorgioercixu.github.io/
+[oasis-lab]: https://oasis-sjtu.github.io/
+[ennan-zhai]: https://ennanzhai.github.io/
+[kun-qian]: https://qiankun11516.github.io/
