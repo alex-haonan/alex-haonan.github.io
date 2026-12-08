@@ -16,6 +16,9 @@ I expect to complete my Ph.D. at Shanghai Jiao Tong University in March 2027.
 My doctoral advisor is [Guangtao Xue][guangtao-xue], and my co-advisor is
 [Erci Xu][erci-xu] of the [OASIS Lab][oasis-lab].
 
+I am currently looking for job opportunities. You can reach me at
+[haonanwu@sjtu.edu.cn](mailto:haonanwu@sjtu.edu.cn).
+
 ## News
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
