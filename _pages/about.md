@@ -3,25 +3,35 @@ permalink: /
 title: "About me"
 excerpt: "About me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Ph.D. Candidate, Shanghai Jiao Tong University (SJTU)  
-Email: haonanwu@sjtu.edu.cn  
-800 Dongchuan Road, SEIEE Building 3, Rm 126, Shanghai, China  
-[Google scholar](https://scholar.google.com.hk/citations?user=C_D9mf8AAAAJ&hl=zh-CN&oi=sra)
+I work on Alibaba’s AI Inference Platform, where I focus on improving the
+reliability and performance of inference engines and caches for large language
+models.
 
-I am a fourth-year Ph.D. student at SJTU. I'm supervised by Professors [Guangtao Xue](https://www.cs.sjtu.edu.cn/~xue-gt/) and [Yichao Chen](https://yichao0319.github.io/) from the MoSI Lab at the School of Electronic Information and Electrical Engineering (SEIEE). Before joining SJTU, I received my B.S. in Network Engineering from the School of Information and Communication Engineering at the University of Electronic Science and Technology of China (UESTC). I'm currently conducting a research internship in the Alibaba Cloud and being advised by [Erci Xu](https://giorgioercixu.github.io/).
+At Shanghai Jiao Tong University, my doctoral advisor is
+[Guangtao Xue][guangtao-xue], and my co-advisor is [Erci Xu][erci-xu] of the
+[OASIS Lab][oasis-lab].
 
-My research interests include computer networks and storage, with a focus on high-performance intra-datacenter network and user-space protocol.
+## News
 
-# Publications
-[**OSDI 2024**] **Ransom Access Memories: Achieving Practical Ransomware Protection in Cloud with DeftPunk**; Zhongyu Wang, Yaheng Song, Erci Xu, **Haonan Wu**, Guangxun Tong, Shizhuo Sun, Haoran Li, Jincheng Liu, Lijun Ding, Rong Liu, Jiaji Zhu, Jiesheng Wu; in 18th USENIX Symposium on Operating Systems Design and Implementation (OSDI'24, CCF-A)
+- I joined Alibaba’s AI Inference Platform team.
+- **July 2026** · [StriaTrace]({{ '/publication/2026-osdi' | relative_url }}) appeared at OSDI 2026.
+- **April 2026** · [Omar]({{ '/publication/2026-eurosys' | relative_url }}) appeared at EuroSys 2026.
+- **February 2026** · [ThinkAhead]({{ '/publication/2026-fast' | relative_url }}) appeared at FAST 2026.
 
-[**ATC 2023**] **Deploying user-space TCP at cloud scale with LUNA**; Lingjun Zhu, Yifan Shen, Erci Xu, Bo Shi, Ting Fu, Shu Ma, Shuguang Chen, Zhongyu Wang, **Haonan Wu**, Xingyu Liao, Zhendan Yang, Zhongqing Chen, Wei Lin, Yijun Hou, Rong Liu, Chao Shi, Jiaji Zhu, Jiesheng Wu; in 2023 USENIX Annual Technical Conference (USENIX ATC'23, CCF-A)
+## Publications
 
-[**INFOCOM 2022**] **OnionCode: enabling multi-priority coding in LED-based optical camera communications**; **Haonan Wu**, Yi-Chao Chen, Guangtao Xue, Yuehu Jiang, Ming Wang, Shiyou Qian, Jiadi Yu, Pai-Yen Chen; in IEEE INFOCOM 2022-IEEE Conference on Computer Communications (INFOCOM'22, CCF-A)
+{% assign publications = site.publications | sort: 'date' | reverse %}
+{% for publication in publications %}
+- **{{ publication.venue }} {{ publication.date | date: '%Y' }}** ·
+  [{{ publication.title }}]({{ publication.url | relative_url }})<br>
+  {{ publication.excerpt | strip_html | strip | replace: 'Haonan Wu', '**Haonan Wu**' }}
+{% endfor %}
 
-[**UBICOMP 2021**] **Material Identification System with Sound Simulation Assisted Method in VR/AR Scenarios**; Yezhou Wang, Zhang Runting, **Haonan Wu**, Guangtao Xue, in Adjunct Proceedings of the 2021 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2021 ACM International Symposium on Wearable Computers (UbiComp'21, CCF-A)
+[guangtao-xue]: https://www.cs.sjtu.edu.cn/en/jiaoshiml/xueguangtao.html
+[erci-xu]: https://giorgioercixu.github.io/
+[oasis-lab]: https://oasis-sjtu.github.io/

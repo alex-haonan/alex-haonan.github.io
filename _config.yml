@@ -24,9 +24,9 @@ author:
   avatar           : "photo.png"
   name             : "Haonan Wu"
   pronouns         : # example: "she/her"  
-  bio              : "Fledgling in the field of systems"
+  bio              : "LLM inference systems"
   location         : "Shanghai, China"
-  employer         : "Shanghai Jiao Tong University"
+  employer         : "Alibaba"
   uri              : # URL
   email            : "haonanwu@sjtu.edu.cn" 
 
