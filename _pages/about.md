@@ -18,6 +18,8 @@ My doctoral advisor is [Guangtao Xue][guangtao-xue], and my co-advisor is
 
 ## News
 
+<div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
+
 - **July 2026** · [StriaTrace]({{ '/publication/2026-osdi' | relative_url }}) appeared at OSDI 2026.
 - **May 2026** · I joined Alibaba’s Bailian Inference Engine and Cache team as
   an intern, with [Lingjun Zhu][lingjun-zhu] as my mentor.
@@ -26,6 +28,8 @@ My doctoral advisor is [Guangtao Xue][guangtao-xue], and my co-advisor is
 - **May 2025** · I joined Alibaba Cloud’s AIS Network Research group as an
   intern, with [Ennan Zhai][ennan-zhai] as my team lead and
   [Kun Qian][kun-qian] as my mentor.
+
+</div>
 
 ## Publications
 

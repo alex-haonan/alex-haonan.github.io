@@ -107,6 +107,26 @@
   }
 }
 
+@media screen {
+  .news-scroll {
+    max-height: 8rem;
+    overflow-y: auto;
+    padding-inline-end: 0.5rem;
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+
+    > ul {
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $primary-color;
+      outline-offset: 2px;
+    }
+  }
+}
+
 .page__hero {
   position: relative;
   margin-bottom: 2em;
