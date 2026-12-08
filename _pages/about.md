@@ -21,8 +21,9 @@ My doctoral advisor is [Guangtao Xue][guangtao-xue], and my co-advisor is
 - **July 2026** · [StriaTrace]({{ '/publication/2026-osdi' | relative_url }}) appeared at OSDI 2026.
 - **April 2026** · [Omar]({{ '/publication/2026-eurosys' | relative_url }}) appeared at EuroSys 2026.
 - **February 2026** · [ThinkAhead]({{ '/publication/2026-fast' | relative_url }}) appeared at FAST 2026.
-- **May 2025** · I joined Alibaba Cloud’s AIS Network Research group, with [Ennan Zhai][ennan-zhai] as my team lead.
-- **May 2025** · [Kun Qian][kun-qian] became my mentor in the AIS Network Research group.
+- **May 2025** · I joined Alibaba Cloud’s AIS Network Research group as an
+  intern, with [Ennan Zhai][ennan-zhai] as my team lead and
+  [Kun Qian][kun-qian] as my mentor.
 
 ## Publications
 
